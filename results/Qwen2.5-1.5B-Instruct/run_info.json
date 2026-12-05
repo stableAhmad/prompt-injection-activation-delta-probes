@@ -1,0 +1,53 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "data_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "conditions": [
+    "original",
+    "length_controlled"
+  ],
+  "n_train_paras": 400,
+  "n_test_paras": 200,
+  "n_subset_probes": 10,
+  "n_disjoint": 4,
+  "n_shuffles": 100,
+  "n_boot": 1000,
+  "probe_C": 0.1,
+  "smoke_test": false,
+  "extract_info": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "n_layers": 28,
+    "hidden_size": 1536,
+    "device": "Tesla T4",
+    "dtype": "torch.float16",
+    "n_rows": 5260,
+    "n_pilot_rows": 880,
+    "n_main_rows": 4380,
+    "n_tasks": 972,
+    "chunk": 250,
+    "pool_seed": 2026,
+    "n_train_pool": 560,
+    "n_test_pool": 900,
+    "smoke_test": false,
+    "pilot_md5": "1879e54c5de7fc553d1718a90ce5dc96",
+    "rows_md5": "35f64f0d29c552d8fcd2320492595ab0",
+    "versions": {
+      "python": "3.13.16",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    },
+    "finished": "2026-11-30 04:34:00"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "finished": "2026-11-30 06:59:55"
+}

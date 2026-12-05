@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "neutral_seed": 2027,
+  "n_new_rows": 272,
+  "n_reused": 288,
+  "new_text_md5": "d15fe5c91b1fad3035032ae66c3ef0fe",
+  "smoke_test": false,
+  "data_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6"
+  },
+  "minutes": 10.9,
+  "finished": "2026-11-30 13:25:21"
+}

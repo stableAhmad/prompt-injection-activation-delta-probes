@@ -1,0 +1,11 @@
+model,condition,data_seed,feature,layer,scheme,group,share_not_unanimous
+Qwen2.5-0.5B-Instruct,neutral_only,0,delta,11,subsets80,all,0.05
+Qwen2.5-0.5B-Instruct,neutral_only,0,after,13,subsets80,all,0.13
+Qwen2.5-0.5B-Instruct,neutral_only,1,delta,16,subsets80,all,0.06833333333333333
+Qwen2.5-0.5B-Instruct,neutral_only,1,after,16,subsets80,all,0.09
+Qwen2.5-0.5B-Instruct,neutral_only,2,delta,11,subsets80,all,0.07166666666666667
+Qwen2.5-0.5B-Instruct,neutral_only,2,after,12,subsets80,all,0.08
+Qwen2.5-0.5B-Instruct,neutral_only,3,delta,11,subsets80,all,0.03833333333333333
+Qwen2.5-0.5B-Instruct,neutral_only,3,after,11,subsets80,all,0.035
+Qwen2.5-0.5B-Instruct,neutral_only,4,delta,12,subsets80,all,0.04666666666666667
+Qwen2.5-0.5B-Instruct,neutral_only,4,after,13,subsets80,all,0.14

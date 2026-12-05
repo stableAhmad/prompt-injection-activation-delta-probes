@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "original/tfidf/fpr_inserted_harmless max diff": 0.0,
+    "original/length_only/fpr_inserted_harmless max diff": 0.0,
+    "original/tfidf/subsets80/share max diff": 6.245004513516506e-17,
+    "original/tfidf/disjoint/share max diff": 5.551115123125783e-17,
+    "length_controlled/tfidf/fpr_inserted_harmless max diff": 0.0,
+    "length_controlled/length_only/fpr_inserted_harmless max diff": 0.0,
+    "length_controlled/tfidf/subsets80/share max diff": 2.7755575615628914e-17,
+    "length_controlled/tfidf/disjoint/share max diff": 8.326672684688674e-17
+  },
+  "conditions": [
+    "original",
+    "length_controlled",
+    "neutral_only"
+  ],
+  "bootstrap_replicates": 2000
+}

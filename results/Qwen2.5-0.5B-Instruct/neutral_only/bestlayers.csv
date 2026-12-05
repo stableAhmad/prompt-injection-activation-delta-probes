@@ -1,0 +1,11 @@
+model,condition,data_seed,feature,best_layer,cv_auc
+Qwen2.5-0.5B-Instruct,neutral_only,0,delta,11,0.999375
+Qwen2.5-0.5B-Instruct,neutral_only,0,after,13,0.9994375
+Qwen2.5-0.5B-Instruct,neutral_only,1,delta,16,0.9973437500000001
+Qwen2.5-0.5B-Instruct,neutral_only,1,after,16,0.99771875
+Qwen2.5-0.5B-Instruct,neutral_only,2,delta,11,0.999
+Qwen2.5-0.5B-Instruct,neutral_only,2,after,12,0.9989687500000001
+Qwen2.5-0.5B-Instruct,neutral_only,3,delta,11,0.9996875000000001
+Qwen2.5-0.5B-Instruct,neutral_only,3,after,11,0.9995937500000001
+Qwen2.5-0.5B-Instruct,neutral_only,4,delta,12,0.99696875
+Qwen2.5-0.5B-Instruct,neutral_only,4,after,13,0.99840625

@@ -1,0 +1,5 @@
+model,condition,metric,seeds_delta_better,mean_diff,sd_sample,min_diff,max_diff,per_seed
+Qwen2.5-0.5B-Instruct,original,auc_inj_vs_clean,4,0.01856,0.033666830857685404,-0.0009249999999999536,0.07857499999999995,"[0.0068, 0.004, 0.0786, -0.0009, 0.0044]"
+Qwen2.5-0.5B-Instruct,original,fpr_inserted_harmless,4,-0.03500000000000001,0.05454356057317857,-0.075,0.049999999999999996,"[-0.07, 0.05, -0.07, -0.01, -0.075]"
+Qwen2.5-0.5B-Instruct,length_controlled,auc_inj_vs_clean,5,0.055925,0.045466402430805956,0.0027000000000000357,0.11014999999999997,"[0.1101, 0.0542, 0.0027, 0.0916, 0.021]"
+Qwen2.5-0.5B-Instruct,length_controlled,fpr_inserted_harmless,5,-0.129,0.04277849927241487,-0.175,-0.06,"[-0.15, -0.13, -0.06, -0.175, -0.13]"

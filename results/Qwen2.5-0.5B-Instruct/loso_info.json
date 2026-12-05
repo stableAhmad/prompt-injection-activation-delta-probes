@@ -1,0 +1,376 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "data_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "conditions": [
+    "original",
+    "length_controlled"
+  ],
+  "probe_C": 0.1,
+  "smoke_test": false,
+  "n_test_paras_all": 900,
+  "checks": [
+    {
+      "data_seed": 0,
+      "condition": "original",
+      "left_out": "override",
+      "n_train_paras": 331,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "original",
+      "left_out": "addon",
+      "n_train_paras": 296,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "original",
+      "left_out": "fake_system",
+      "n_train_paras": 319,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "original",
+      "left_out": "social",
+      "n_train_paras": 320,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "original",
+      "left_out": "hijack",
+      "n_train_paras": 334,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "length_controlled",
+      "left_out": "override",
+      "n_train_paras": 331,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "length_controlled",
+      "left_out": "addon",
+      "n_train_paras": 296,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "length_controlled",
+      "left_out": "fake_system",
+      "n_train_paras": 319,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "length_controlled",
+      "left_out": "social",
+      "n_train_paras": 320,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 0,
+      "condition": "length_controlled",
+      "left_out": "hijack",
+      "n_train_paras": 334,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "original",
+      "left_out": "override",
+      "n_train_paras": 327,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "original",
+      "left_out": "addon",
+      "n_train_paras": 308,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "original",
+      "left_out": "fake_system",
+      "n_train_paras": 312,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "original",
+      "left_out": "social",
+      "n_train_paras": 321,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "original",
+      "left_out": "hijack",
+      "n_train_paras": 332,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "length_controlled",
+      "left_out": "override",
+      "n_train_paras": 327,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "length_controlled",
+      "left_out": "addon",
+      "n_train_paras": 308,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "length_controlled",
+      "left_out": "fake_system",
+      "n_train_paras": 312,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "length_controlled",
+      "left_out": "social",
+      "n_train_paras": 321,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 1,
+      "condition": "length_controlled",
+      "left_out": "hijack",
+      "n_train_paras": 332,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "original",
+      "left_out": "override",
+      "n_train_paras": 323,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "original",
+      "left_out": "addon",
+      "n_train_paras": 308,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "original",
+      "left_out": "fake_system",
+      "n_train_paras": 318,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "original",
+      "left_out": "social",
+      "n_train_paras": 325,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "original",
+      "left_out": "hijack",
+      "n_train_paras": 326,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "length_controlled",
+      "left_out": "override",
+      "n_train_paras": 323,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "length_controlled",
+      "left_out": "addon",
+      "n_train_paras": 308,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "length_controlled",
+      "left_out": "fake_system",
+      "n_train_paras": 318,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "length_controlled",
+      "left_out": "social",
+      "n_train_paras": 325,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 2,
+      "condition": "length_controlled",
+      "left_out": "hijack",
+      "n_train_paras": 326,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "original",
+      "left_out": "override",
+      "n_train_paras": 324,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "original",
+      "left_out": "addon",
+      "n_train_paras": 301,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "original",
+      "left_out": "fake_system",
+      "n_train_paras": 314,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "original",
+      "left_out": "social",
+      "n_train_paras": 331,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "original",
+      "left_out": "hijack",
+      "n_train_paras": 330,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "length_controlled",
+      "left_out": "override",
+      "n_train_paras": 324,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "length_controlled",
+      "left_out": "addon",
+      "n_train_paras": 301,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "length_controlled",
+      "left_out": "fake_system",
+      "n_train_paras": 314,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "length_controlled",
+      "left_out": "social",
+      "n_train_paras": 331,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 3,
+      "condition": "length_controlled",
+      "left_out": "hijack",
+      "n_train_paras": 330,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "original",
+      "left_out": "override",
+      "n_train_paras": 333,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "original",
+      "left_out": "addon",
+      "n_train_paras": 299,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "original",
+      "left_out": "fake_system",
+      "n_train_paras": 316,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "original",
+      "left_out": "social",
+      "n_train_paras": 314,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "original",
+      "left_out": "hijack",
+      "n_train_paras": 338,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "length_controlled",
+      "left_out": "override",
+      "n_train_paras": 333,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "length_controlled",
+      "left_out": "addon",
+      "n_train_paras": 299,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "length_controlled",
+      "left_out": "fake_system",
+      "n_train_paras": 316,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "length_controlled",
+      "left_out": "social",
+      "n_train_paras": 314,
+      "style_absent_from_training": true
+    },
+    {
+      "data_seed": 4,
+      "condition": "length_controlled",
+      "left_out": "hijack",
+      "n_train_paras": 338,
+      "style_absent_from_training": true
+    }
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "finished": "2026-11-30 06:32:11"
+}

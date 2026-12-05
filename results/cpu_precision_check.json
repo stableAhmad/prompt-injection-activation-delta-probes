@@ -1,0 +1,54 @@
+{
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "models": {
+    "Qwen2.5-0.5B-Instruct": {
+      "rows_checked": [
+        0,
+        584,
+        1168,
+        1753,
+        2337,
+        2921,
+        3506,
+        4090,
+        4674,
+        5259
+      ],
+      "n_layers": 24,
+      "cosine_after_min": 0.9999953508377075,
+      "cosine_after_mean": 0.9999977183838685,
+      "cosine_delta_min": 0.9989794492721558,
+      "cosine_delta_mean": 0.9998709636429945,
+      "max_abs_diff": 0.35823822021484375,
+      "max_abs_diff_after_float16": 0.34375,
+      "largest_abs_value": 177.875,
+      "max_abs_diff_relative": 0.0020139885886990513,
+      "seconds": 95.0
+    },
+    "Qwen2.5-1.5B-Instruct": {
+      "rows_checked": [
+        0,
+        584,
+        1168,
+        1753,
+        2337,
+        2921,
+        3506,
+        4090,
+        4674,
+        5259
+      ],
+      "n_layers": 28,
+      "cosine_after_min": 0.9998738169670105,
+      "cosine_after_mean": 0.9999941493783678,
+      "cosine_delta_min": 0.997826099395752,
+      "cosine_delta_mean": 0.9998368203639985,
+      "max_abs_diff": 0.2719268798828125,
+      "max_abs_diff_after_float16": 0.25,
+      "largest_abs_value": 138.75,
+      "max_abs_diff_relative": 0.0019598333685247747,
+      "seconds": 229.5
+    }
+  }
+}

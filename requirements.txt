@@ -1,0 +1,9 @@
+# Versions recorded by the Colab runs in results/*/extract_info.json and run_info.json (Python 3.13).
+torch==2.14.1
+transformers==5.22.1
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+datasets
+packaging
+matplotlib
